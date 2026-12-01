@@ -18,7 +18,7 @@ Cada persona tiene su propio link (GitHub Pages):
 2. Toca **Personalizar**, abre cualquier puerta, cambia título, mensaje, poema o foto/audio y dale **Guardar**.
    (Esto solo se guarda en *tu* navegador como borrador.)
 3. Toca **Exportar**: se descarga un archivo con el mismo nombre (ej. `andrea-9x2.html`).
-4. En GitHub, entra al repositorio → **Add file → Upload files**, sube ese archivo y dale **Commit changes**.
+4. En GitHub, entra al repositorio, cambia a la rama **gh-pages** (botón de ramas arriba a la izquierda) → **Add file → Upload files**, sube ese archivo y dale **Commit changes**.
    Reemplaza al anterior y en 1–2 minutos la persona ya ve la versión nueva en el mismo link.
 
 Lo que la persona ya abrió o canjeó se conserva aunque actualices el contenido.
