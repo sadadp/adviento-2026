@@ -1,0 +1,391 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Adviento 2026//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Calendario de Adviento
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-1@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261201T080000
+DTEND:20261201T081500
+SUMMARY:🎁 Se abrió la puerta 1
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 1
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-2@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261202T080000
+DTEND:20261202T081500
+SUMMARY:🎁 Se abrió la puerta 2
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 2
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-3@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261203T080000
+DTEND:20261203T081500
+SUMMARY:🎁 Se abrió la puerta 3
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 3
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-4@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261204T080000
+DTEND:20261204T081500
+SUMMARY:🎁 Se abrió la puerta 4
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 4
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-5@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261205T080000
+DTEND:20261205T081500
+SUMMARY:🎁 Se abrió la puerta 5
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 5
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-6@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261206T080000
+DTEND:20261206T081500
+SUMMARY:🎁 Se abrió la puerta 6
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 6
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-7@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261207T080000
+DTEND:20261207T081500
+SUMMARY:🎁 Se abrió la puerta 7
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 7
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-8@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261208T080000
+DTEND:20261208T081500
+SUMMARY:🎁 Se abrió la puerta 8
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 8
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-9@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261209T080000
+DTEND:20261209T081500
+SUMMARY:🎁 Se abrió la puerta 9
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 9
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-10@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261210T080000
+DTEND:20261210T081500
+SUMMARY:🎁 Se abrió la puerta 10
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 10
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-11@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261211T080000
+DTEND:20261211T081500
+SUMMARY:🎁 Se abrió la puerta 11
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 11
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-12@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261212T080000
+DTEND:20261212T081500
+SUMMARY:🎁 Se abrió la puerta 12
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 12
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-13@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261213T080000
+DTEND:20261213T081500
+SUMMARY:🎁 Se abrió la puerta 13
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 13
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-14@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261214T080000
+DTEND:20261214T081500
+SUMMARY:🎁 Se abrió la puerta 14
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 14
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-15@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261215T080000
+DTEND:20261215T081500
+SUMMARY:🎁 Se abrió la puerta 15
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 15
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-16@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261216T080000
+DTEND:20261216T081500
+SUMMARY:🎁 Se abrió la puerta 16
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 16
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-17@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261217T080000
+DTEND:20261217T081500
+SUMMARY:🎁 Se abrió la puerta 17
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 17
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-18@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261218T080000
+DTEND:20261218T081500
+SUMMARY:🎁 Se abrió la puerta 18
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 18
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-19@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261219T080000
+DTEND:20261219T081500
+SUMMARY:🎁 Se abrió la puerta 19
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 19
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-20@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261220T080000
+DTEND:20261220T081500
+SUMMARY:🎁 Se abrió la puerta 20
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 20
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-21@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261221T080000
+DTEND:20261221T081500
+SUMMARY:🎁 Se abrió la puerta 21
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 21
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-22@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261222T080000
+DTEND:20261222T081500
+SUMMARY:🎁 Se abrió la puerta 22
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 22
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-23@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261223T080000
+DTEND:20261223T081500
+SUMMARY:🎁 Se abrió la puerta 23
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎁 Se abrió la puerta 23
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:adviento2026-keka-4m7-24@sadadp.github.io
+DTSTAMP:20261201T000000Z
+DTSTART:20261224T080000
+DTEND:20261224T081500
+SUMMARY:🎄 ¡Nochebuena! Se abrió la última puerta
+DESCRIPTION:Tu calendario de adviento te espera: https://sadadp.github.io/a
+ dviento-2026/keka-4m7.html
+URL:https://sadadp.github.io/adviento-2026/keka-4m7.html
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🎄 ¡Nochebuena! Se abrió la última puerta
+TRIGGER:PT0M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
